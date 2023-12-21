@@ -48,6 +48,7 @@ These are not supported at the moment.
 Paranoia is intended to be played with a deck of cards. Foundry's implementation does not work super well with this - at least not without a lot of hacking I didn't want to do. As such, every item in the game has a card created for it and placed into a deck for that type of cards, but these are distinct entities. 
 
 Key notes about this:
+* Because of how cards are used in this system, cards should be created as items, not as Cards. This means you should manage your cards in the `items` tab, not the `card stacks` tab
 * You should not need to know about this, but the state can get a bit funky
 * Players or GMs may draw/deal from a "deck of cards" whose state is automatically maintained
 * There are three decks for every type of card
